@@ -50,7 +50,7 @@
 .mapfull__count strong { color: var(--red); }
 .mp-pin { width: max-content; padding: 5px 12px; border: 1px solid rgba(27,28,26,.15); border-radius: 9999px; background: #fff; font: 700 13px var(--font); color: var(--ink); white-space: nowrap; transform: translate(-50%, -50%); box-shadow: 0 2px 8px rgba(0,0,0,.3); cursor: pointer; transition: transform .15s; }
 .mp-pin:hover { transform: translate(-50%, -50%) scale(1.1); }
-.mp-pin--on { background: var(--ink); color: #fff; transform: translate(-50%, -50%) scale(1.15); }
+.mp-pin--on { background: var(--red); border-color: var(--red); color: #fff; transform: translate(-50%, -50%) scale(1.15); }
 .mp-school { width: max-content; padding: 6px 12px; border-radius: var(--r-md); background: var(--ink); font: 600 12px var(--font); color: #fff; transform: translate(-50%, -50%); box-shadow: 0 2px 8px rgba(0,0,0,.3); }
 .mapfull__card { position: absolute; top: calc(var(--header-h) + 16px); right: 16px; z-index: 500; width: 360px; overflow: hidden; border-radius: var(--r-lg); background: var(--white); box-shadow: var(--shadow-md); }
 .mapfull__pic { position: relative; height: 160px; background: linear-gradient(135deg, #f3dfc9, #d9e8d2); }
@@ -216,7 +216,7 @@
 .sf__chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .sf__chip { padding: 7px 14px; border: 1px solid var(--line); border-radius: var(--r-full); background: var(--white); font-family: inherit; font-size: 13px; font-weight: 500; color: var(--ink); cursor: pointer; transition: background .15s, border-color .15s; }
 .sf__chip:hover { border-color: var(--sub); }
-.sf__chip.on { border-color: var(--ink); background: var(--ink); color: #fff; }
+.sf__chip.on { border-color: var(--red); background: var(--red); color: #fff; }
 @media (max-width: 1000px) { .sf { position: static; max-height: none; overflow: visible; } }
 
 /* ===== Yêu cầu đăng nhập ===== */

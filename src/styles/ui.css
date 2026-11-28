@@ -172,7 +172,7 @@
 }
 
 .chip--active {
-  background: var(--ink);
+  background: var(--red);
   color: var(--white);
 }
 
